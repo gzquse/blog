@@ -82,6 +82,13 @@ const Home = ({ name, title }) => {
             Language Models. I am a recipient of the{" "}
             <strong>NERSC AY 2025 Director Reserve Allocation Award</strong>.
           </p>
+          <p className="hero-note">
+            Perhaps AI is solving the greatest problems in quantum information theory, breaking
+            algorithms with potentially better PQC algorithms, or even developing innovative
+            methods. But they / it do not understand that a human-trained PhD can enjoy a couple
+            of drinks and spare a few words for an entire paper with facial expressions that can
+            be comprehended by our kind.
+          </p>
           <div style={{ marginTop: "1.5rem" }}>
             <h3 style={{ marginBottom: "0.75rem", color: "#4E567E" }}>Research Interests</h3>
             <div className="tags-container">

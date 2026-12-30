@@ -206,6 +206,15 @@ div nav a:hover {
   padding-top: 0.5rem;
 }
 
+.hero-note {
+  margin-top: 1.25rem;
+  padding-left: 1rem;
+  border-left: 3px solid #4E567E;
+  color: #555;
+  font-style: italic;
+  line-height: 1.8;
+}
+
 /* ── Tags ── */
 .tags-container {
   display: flex;
